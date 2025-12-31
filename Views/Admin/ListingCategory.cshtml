@@ -1,0 +1,42 @@
+﻿@model REALTOR_E_PROJECT.Models.CategoryListing
+
+@{
+    ViewData["Title"] = "Create Listing Category";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Add Listing Category</h4>
+            <p class="card-description">Fill in the details below</p>
+
+            <form asp-action="ListingCategory" method="post" class="forms-sample">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <!-- Category Name -->
+                <div class="form-group">
+                    <label asp-for="CategoryName" class="control-label"></label>
+                    <input asp-for="CategoryName" class="form-control" placeholder="Enter category name" />
+                    <span asp-validation-for="CategoryName" class="text-danger"></span>
+                </div>
+
+                <!-- Listing Name -->
+                <div class="form-group">
+                    <label asp-for="ListingName" class="control-label"></label>
+                    <input asp-for="ListingName" class="form-control" placeholder="Enter listing name" />
+                    <span asp-validation-for="ListingName" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-gradient-primary me-2">Create</button>
+                <a asp-action="Index" class="btn btn-light">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

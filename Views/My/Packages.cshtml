@@ -1,0 +1,91 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Packages";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<section id="pricing" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-success">Our <span class="text-danger">Packages</span></h2>
+            <p class="text-muted">Choose a plan that suits your real estate goals.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- BASIC PLAN -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-lg rounded-4 h-100 text-center p-4 hover-up">
+                    <h5 class="text-uppercase text-muted">Basic</h5>
+                    <h1 class="fw-bold text-success my-3">$99</h1>
+                    <p class="text-secondary mb-4">Ideal for individuals starting their property listings.</p>
+                    <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 230px;">
+                        <li>✔ 10 Property Listings</li>
+                        <li>✔ Direct Agent Contact</li>
+                        <li>✔ Valid for 2 Months</li>
+                        <li>✔ Email Support</li>
+                    </ul>
+                    <a asp-controller="My" asp-action="Payment"
+                       asp-route-plan="Basic" asp-route-amount="99"
+                       class="btn btn-outline-success rounded-pill px-4">Choose Basic</a>
+                </div>
+            </div>
+
+            <!-- STANDARD PLAN -->
+            <div class="col-md-4">
+                <div class="card border-3 border-danger shadow rounded-4 h-100 text-center p-4 bg-white position-relative">
+                    <span class="badge bg-danger position-absolute top-0 start-50 translate-middle rounded-pill px-3 py-2 shadow-sm">Popular</span>
+                    <h5 class="text-uppercase text-muted mt-4">Standard</h5>
+                    <h1 class="fw-bold text-danger my-3">$149</h1>
+                    <p class="text-secondary mb-4">Perfect for growing agents and small real estate teams.</p>
+                    <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 230px;">
+                        <li>✔ 25 Property Listings</li>
+                        <li>✔ Featured Property Placement</li>
+                        <li>✔ Valid for 3 Months</li>
+                        <li>✔ Priority Support</li>
+                    </ul>
+                    <a asp-controller="My" asp-action="Payment"
+                       asp-route-plan="Standard" asp-route-amount="149"
+                       class="btn btn-success rounded-pill px-4">Choose Standard</a>
+
+                </div>
+            </div>
+
+            <!-- PREMIUM PLAN -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow-lg rounded-4 h-100 text-center p-4 hover-up">
+                    <h5 class="text-uppercase text-muted">Premium</h5>
+                    <h1 class="fw-bold text-success my-3">$199</h1>
+                    <p class="text-secondary mb-4">Best for professional agents managing multiple listings.</p>
+                    <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 230px;">
+                        <li>✔ Unlimited Property Listings</li>
+                        <li>✔ Highlighted Featured Ads</li>
+                        <li>✔ Valid for 6 Months</li>
+                        <li>✔ Dedicated Account Manager</li>
+                    </ul>
+                    <a asp-controller="My" asp-action="Payment"
+                       asp-route-plan="Premium" asp-route-amount="199"
+                       class="btn btn-outline-danger rounded-pill px-4">Choose Premium</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .hover-up {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .hover-up:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 128, 0, 0.15);
+        }
+</style>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,68 @@
+﻿@model IEnumerable<REALTOR_E_PROJECT.Models.Payment>
+@{
+    ViewData["Title"] = "Admin Reports";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="page-header">
+    <h3 class="page-title">📊 Admin Dashboard & Reports</h3>
+</div>
+
+<div class="row">
+    <div class="col-md-3 grid-margin stretch-card">
+        <div class="card bg-gradient-primary text-white">
+            <div class="card-body">
+                <h4>Total Agents</h4>
+                <h2>@ViewBag.TotalAgents</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 grid-margin stretch-card">
+        <div class="card bg-gradient-success text-white">
+            <div class="card-body">
+                <h4>Total Sellers</h4>
+                <h2>@ViewBag.TotalSellers</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 grid-margin stretch-card">
+        <div class="card bg-gradient-warning text-white">
+            <div class="card-body">
+                <h4>Total Listings</h4>
+                <h2>@ViewBag.TotalListings</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 grid-margin stretch-card">
+        <div class="card bg-gradient-info text-white">
+            <div class="card-body">
+                <h4>Total Payments</h4>
+                <h2>@ViewBag.TotalPayments</h2>
+                <p>Amount: Rs. @ViewBag.TotalAmount</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h4 class="mt-4 mb-3">💰 Recent Payments</h4>
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Plan</th>
+            <th>Amount</th>
+            <th>Method</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var payment in Model)
+        {
+            <tr>
+                <td>@payment.Plan</td>
+                <td>Rs. @payment.Amount</td>
+                <td>@payment.PaymentMethod</td>
+                <td>@payment.PaymentDate.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>

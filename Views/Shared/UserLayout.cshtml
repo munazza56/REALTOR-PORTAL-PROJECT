@@ -1,0 +1,151 @@
+﻿@{
+    var userRole = Context.Session.GetString("UserRole");
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RealtorsPortal</title>
+    <link href="~/HomeAssets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/HomeAssets/css/font-awesome.min.css" rel="stylesheet">
+    <link href="~/HomeAssets/css/global.css" rel="stylesheet">
+    <link href="~/HomeAssets/css/index.css" rel="stylesheet" asp-append-version="true" />
+    <link href="https://fonts.googleapis.com/css2?family=Noticia+Text&display=swap" rel="stylesheet">
+    <script src="~/HomeAssets/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <section id="top">
+        <div class="container">
+            <div class="row top_1">
+                <div class="col-md-5">
+                    <div class="top_1l">
+                        <ul class="mb-0">
+                            <li style="margin-right:10px;" class="d-inline-block col_light">Follow Us :</li>
+                            <li style="margin-right:10px;" class="d-inline-block"><a class="text-white" href="#"><i class="fa fa-facebook"></i></a></li>
+                            <li style="margin-right:10px;" class="d-inline-block"><a class="text-white" href="#"><i class="fa fa-instagram"></i></a></li>
+                            <li style="margin-right:10px;" class="d-inline-block"><a class="text-white" href="#"><i class="fa fa-twitter"></i></a></li>
+                            <li class="d-inline-block"><a class="text-white" href="#"><i class="fa fa-vimeo"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-7">
+                    <div class="top_1r float-end">
+                        <ul class="mb-0">
+                            <li style="margin-right:10px;" class="d-inline-block">
+                                <a class="text-white" href="#"><i class="fa fa-phone col_light me-1"></i> +123 123 456 </a>
+                            </li>
+
+                            @* ✅ Show Login/Register only if NOT logged in *@
+                            @if (string.IsNullOrEmpty(userRole))
+                            {
+                                <li style="margin-right:10px;" class="d-inline-block">
+                                    <a class="text-white" asp-controller="My" asp-action="SignIn"> Login </a>
+                                </li>
+                                <li style="margin-right:10px;" class="d-inline-block">
+                                    <a class="text-white" asp-controller="My" asp-action="Register"> Register </a>
+                                </li>
+                            }
+                            else
+                            {
+                                @* ✅ Show Logout when logged in *@
+                                <li style="margin-right:10px;" class="d-inline-block">
+                                    <a class="text-warning fw-bold" asp-controller="My" asp-action="Logout">
+                                        <i class="fa fa-sign-out"></i> Logout
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="header">
+        <nav class="navbar navbar-expand-md navbar-light bg-white" id="navbar_sticky">
+            <div class="container">
+                <a class="navbar-brand col_1" asp-controller="My" asp-action="Index">
+                    <i class="fa fa-home col_1"></i> Realtors <span class="col_4">Portal</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-0 ms-auto">
+                        <li class="nav-item"><a class="nav-link active" asp-controller="My" asp-action="Index">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="AboutUs">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="FAQS">FAQS</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="AgentAdsList">Agent</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="MortageCalculator">Mortage Calculator</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="Packages">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="My" asp-action="SellerAdsList">Seller</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <div>
+        @RenderBody()
+    </div>
+
+    <!-- 🔹 Footer -->
+    <section id="footer">
+        <div class="footer_m">
+            <div class="container">
+                <div class="row footer_1">
+                    <div class="col-md-6">
+                        <div class="footer_1l">
+                            <h2 class="text-white"><span class="col_4">Newsletter</span> – Get Updates & News</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer_1r">
+                            <div class="input-group">
+                                <input type="text" class="form-control form_2" placeholder="Enter Your Email ">
+                                <span class="input-group-btn">
+                                    <button class="btn btn-primary" type="button">Subscribe</button>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row footer_3 text-center">
+                    <div class="col-md-12">
+                        <p class="mb-0 col_3 mt-3">© 2025 RealtorsPortal. All Rights Reserved | Design by <a class="col_1" href="#">Munazza</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        window.onscroll = function() { myFunction(); };
+
+        var navbar_sticky = document.getElementById("navbar_sticky");
+        var sticky = navbar_sticky.offsetTop;
+        var navbar_height = document.querySelector('.navbar').offsetHeight;
+
+        function myFunction() {
+            if (window.pageYOffset >= sticky + navbar_height) {
+                navbar_sticky.classList.add("sticky")
+                document.body.style.paddingTop = navbar_height + 'px';
+            } else {
+                navbar_sticky.classList.remove("sticky");
+                document.body.style.paddingTop = '0'
+            }
+        }
+    </script>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

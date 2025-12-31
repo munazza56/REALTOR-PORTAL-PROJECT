@@ -1,0 +1,73 @@
+﻿@model REALTOR_E_PROJECT.Models.Payment
+@{
+    ViewData["Title"] = "Payment";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<div class="container my-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-5">
+            <h3 class="fw-bold text-success mb-3">Confirm Your Payment</h3>
+            <p class="text-muted">Plan: <strong>@ViewBag.Plan</strong></p>
+            <p class="text-muted mb-4">Amount: <strong>$@ViewBag.Amount</strong></p>
+
+            <form asp-action="Payment" method="post">
+                <input type="hidden" asp-for="Plan" value="@ViewBag.Plan" />
+                <input type="hidden" asp-for="Amount" value="@ViewBag.Amount" />
+
+                <div class="form-group mb-3">
+                    <label asp-for="PaymentMethod" class="form-label">Select Payment Method</label>
+                    <select asp-for="PaymentMethod" class="form-select">
+                        <option value="">-- Select Payment Method --</option>
+                        <option>JazzCash</option>
+                        <option>EasyPaisa</option>
+                        <option>Credit Card</option>
+                    </select>
+                    <span asp-validation-for="PaymentMethod" class="text-danger"></span>
+                </div>
+
+                <div id="cardFields" style="display:none;">
+                    <div class="form-group mb-3">
+                        <label asp-for="CardName" class="form-label">Card Holder Name</label>
+                        <input asp-for="CardName" class="form-control" placeholder="Enter name on card" />
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="CardNumber" class="form-label">Card Number</label>
+                        <input asp-for="CardNumber" class="form-control" maxlength="16" placeholder="XXXX XXXX XXXX XXXX" />
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Expiry" class="form-label">Expiry (MM/YY)</label>
+                            <input asp-for="Expiry" class="form-control" placeholder="MM/YY" />
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="CVV" class="form-label">CVV</label>
+                            <input asp-for="CVV" class="form-control" maxlength="3" placeholder="123" />
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success px-5">Confirm Payment</button>
+                <a asp-action="Packages" class="btn btn-secondary ms-2">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.querySelector('[name="PaymentMethod"]').addEventListener('change', function () {
+            var cardFields = document.getElementById('cardFields');
+            if (this.value === 'Credit Card') {
+                cardFields.style.display = 'block';
+            } else {
+                cardFields.style.display = 'none';
+            }
+        });
+    </script>
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

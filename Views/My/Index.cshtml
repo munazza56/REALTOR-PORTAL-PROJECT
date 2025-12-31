@@ -1,0 +1,543 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+<style>
+	.banner-content {
+		text-align: center;
+		color: #fff;
+		padding: 60px 20px;
+	}
+
+		.banner-content h4 {
+			font-size: 20px;
+			margin-bottom: 0px;
+		}
+
+		.banner-content p {
+			font-size: 18px;
+			margin-bottom: 0px;
+		}
+
+	#locate {
+		padding-top: 40px;
+		padding-bottom: 40px;
+	}
+
+	.locate_2i2 {
+		top: 0;
+		width: 100%;
+		height: 100%;
+		background: #00000061;
+		padding-top: 210px;
+		padding-left: 20px;
+	}
+
+		.locate_2i2:hover {
+			background: #00000087;
+		}
+
+		.locate_2i2 h4 {
+			transition: all 0.5s;
+		}
+
+		.locate_2i2 h6 {
+			transition: all 0.5s;
+		}
+
+		.locate_2i2:hover h4 {
+			transform: translateY(-20px);
+			transition: all 0.5s;
+		}
+
+		.locate_2i2:hover h6 {
+			transform: translateY(-20px);
+			transition: all 0.5s;
+		}
+
+	/* #offer { */
+	/* 	background-image: url(../img/9.jpg); */
+	/* 	background-position: center; */
+	/* 	background-size: cover; */
+	/* } */
+</style>
+
+<section id="center" class="center_h">
+	<div class="banner-content">
+		<h4>Find Your Dream Home Today</h4>
+		<p>Buy, sell, or rent properties in your favorite city with trusted agents.</p>
+
+		<!-- <div class="banner-buttons">
+		  <a href="#" class="btn-primary">Buy Property</a>
+		  <a href="#" class="btn-secondary">Rent Property</a>
+		</div> -->
+
+
+
+		<div class="container">
+			<div class="row center_h1">
+				<div class="col-md-3">
+				</div>
+				<div class="col-md-6">
+					<div class="center_h1r">
+						<div class="center_h1ri mt-0 row">
+							<div class="col-md-12">
+								<div class="center_h1ril text-center">
+									<div class="input-group">
+
+										<input type="text" class="form-control form_2" placeholder="Enter Location, Property, Landmark">
+										<span class="input-group-btn">
+											<button class="btn btn-primary" type="button">
+												<i class="fa fa-search"></i>
+											</button>
+										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="center_h1ri row">
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">All Actions</option>
+										<option>Rent</option>
+										<option>Sale</option>
+										<option>Sold Out</option>
+									</select>
+								</div>
+							</div>
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">All Types</option>
+										<option>Apartment</option>
+										<option>Business</option>
+										<option>House</option>
+										<option>Luxury</option>
+										<option>Residential</option>
+										<option>Restaurant</option>
+										<option>Single Family</option>
+										<option>Villa</option>
+									</select>
+								</div>
+							</div>
+						</div>
+						<div class="center_h1ri row">
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">All Cities</option>
+										<option>Delhi</option>
+										<option>Lucknow</option>
+										<option>Kanpur</option>
+										<option>Kolkata</option>
+										<option>Surat</option>
+										<option>Gorakhpur</option>
+									</select>
+								</div>
+							</div>
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">Min Rooms</option>
+										<option>All Rooms</option>
+										<option>1</option>
+										<option>2</option>
+										<option>3</option>
+										<option>4</option>
+										<option>5</option>
+										<option>6</option>
+									</select>
+								</div>
+							</div>
+						</div>
+						<div class="center_h1ri row">
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">All Bed Rooms</option>
+										<option>Min Bed Rooms</option>
+										<option>1</option>
+										<option>2</option>
+										<option>3</option>
+										<option>4</option>
+										<option>5</option>
+										<option>6</option>
+									</select>
+								</div>
+							</div>
+							<div class="col-md-6">
+								<div class="center_h1ril">
+									<select class="form-select" aria-label="Default select example">
+										<option selected="">All Baths</option>
+										<option>Min Baths</option>
+										<option>1</option>
+										<option>2</option>
+										<option>3</option>
+										<option>4</option>
+										<option>5</option>
+										<option>6</option>
+									</select>
+								</div>
+							</div>
+						</div>
+						<div class="center_h1ri row">
+							<div class="col-md-12">
+								<div class="center_h1ril">
+									<h5 class="mb-0 text-center"><a class="button" href="#">SUBMIT</a></h5>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+</section>
+
+<section id="locate">
+	<div class="container">
+		<div class="row locate_1 mb-4 text-center">
+			<div class="col-md-12">
+				<h2>Popular <span class="col_4">Locations</span></h2>
+				<p class="mb-0">Find properties in the most trending cities of the world.<br> Discover homes, apartments, and villas for sale or rent.</p>
+			</div>
+		</div>
+		<div class="row locate_2 mb-4">
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/project-1.jpg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Karachi</h4>
+						<h6 class="text-light">DHA, Clifton, Bahria Town</h6>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/lahore-2.jpg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Lahore</h4>
+						<h6 class="text-light">CBD Punjab (PCBDDA), Lahore</h6>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/islamabad-3.jpg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Islamabad</h4>
+						<h6 class="text-light">DHA Defence Phase 2, Islamabad</h6>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row locate_2">
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/multan-4.jpeg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Multan</h4>
+						<h6 class="text-light">DHA Defence, Multan</h6>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/rawalpindi-6.jpg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Rawalpindi</h4>
+						<h6 class="text-light">River View Commercial, Rawalpindi</h6>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="locate_2i position-relative">
+					<div class="locate_2i1">
+						<img src="~/HomeAssets/img/karachi-5.jpg" height="280" class="w-100" alt="abc">
+					</div>
+					<div class="locate_2i2 position-absolute">
+						<h4 class="text-white">Karachi</h4>
+						<h6 class="text-light">
+							Surjani Town, Karachi
+
+
+						</h6>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="offer" style="background-image:url('@Url.Content("~/HomeAssets/img/9.jpg")'); background-size:cover;">
+	<div class="offer_m">
+		<div class="container">
+			<div class="row locate_1 mb-4 text-center">
+				<div class="col-md-12">
+					<h2 class="text-white">What <span class="col_4">We Offer</span></h2>
+					<p class="mb-0 col_3">Discover the best real estate services designed to make your buying and selling process faster, safer, and easier.</p>
+				</div>
+			</div>
+			<div class="row offer_1">
+				<div class="col-md-5">
+					<div class="offer_1l">
+						<h2 class="text-white">We’re <span class="col_4">Offering</span> Unmatched Realtor portal Services</h2>
+						<p class="col_3">
+							At Realtor Portal, we connect you with the most trusted agents and verified listings across Pakistan.
+							Whether you're buying, selling, or renting, we make the process simple, secure, and transparent.
+							Our goal is to help you find your dream property without any hassle — all from the comfort of your home.
+						</p>
+						<p class="col_3">
+							We offer a wide range of real estate services including property management, legal support, price comparison, and market insights.
+							With advanced search filters, 360° virtual tours, and expert agents, we ensure you make the right investment decision every time.
+						</p>
+						<div class="offer_1li row">
+							<div class="col-md-4 col-sm-4">
+								<div class="offer_1li1">
+									<h3 class="col_1">2700</h3>
+									<h5 class="text-white">Clients</h5>
+								</div>
+							</div>
+							<div class="col-md-4 col-sm-4">
+								<div class="offer_1li1">
+									<h3 class="col_1">22</h3>
+									<h5 class="text-white">Awards</h5>
+								</div>
+							</div>
+							<div class="col-md-4 col-sm-4">
+								<div class="offer_1li1">
+									<h3 class="col_1">2332</h3>
+									<h5 class="text-white">Projects</h5>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-7">
+					<div class="offer_1r row mb-4">
+						<div class="col-md-6">
+							<div class="offer_1ri">
+								<span class="col_1"><i class="fa fa-desktop"></i></span>
+								<h4><a class="text-white" href="#">Buy or Sell Property</a></h4>
+								<p class="col_3 mb-0">Find the perfect buyer or seller with our trusted Realtor network and expert advice.</p>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<div class="offer_1ri">
+								<span class="col_1"><i class="fa fa-database"></i></span>
+								<h4><a class="text-white" href="#">Easy Home Loan</a></h4>
+								<p class="col_3 mb-0">Get financial assistance from leading banks with low-interest property loans.</p>
+							</div>
+						</div>
+					</div>
+					<div class="offer_1r row">
+						<div class="col-md-6">
+							<div class="offer_1ri">
+								<span class="col_1"><i class="fa fa-lock"></i></span>
+								<h4><a class="text-white" href="#">Property Insurance</a></h4>
+								<p class="col_3 mb-0">Protect your investment with comprehensive property insurance options.</p>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<div class="offer_1ri">
+								<span class="col_1"><i class="fa fa-codepen"></i></span>
+								<h4><a class="text-white" href="#">Interior Design</a></h4>
+								<p class="col_3 mb-0">Make your new home beautiful with our professional interior design partners.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+<section id="testim">
+	<div class="container">
+		<div class="row locate_1 mb-4 text-center">
+			<div class="col-md-12">
+				<h2>Happy <span class="col_4">Clients</span></h2>
+				<p class="mb-0"> See what our satisfied clients have to say about working with Realtor Portal.</p>
+			</div>
+		</div>
+		<div class="row testim_1">
+			<div id="carouselExampleCaptions1" class="carousel slide" data-bs-ride="carousel">
+				<div class="carousel-indicators">
+					<button type="button" data-bs-target="#carouselExampleCaptions1" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions1" data-bs-slide-to="1" aria-label="Slide 2" class=""></button>
+					<button type="button" data-bs-target="#carouselExampleCaptions1" data-bs-slide-to="2" aria-label="Slide 3" class="" aria-current="true"></button>
+				</div>
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<div class="testim_1i row">
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/a-1.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1">   “Realtor Portal helped me find my dream apartment in Karachi within days! Their agents were super helpful and professional.”</p>
+									<h5>Ayesha Khan</h5>
+									<h6 class="col_2 mb-0">Karachi</h6>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/ah-1.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1"> “Great platform! The property search and filters made it really easy to find the perfect home for my family.”</p>
+									<h5>Ahmed Raza</h5>
+									<h6 class="col_2 mb-0">Lahore</h6>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/s-1.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1"> “I loved the transparency and quick response. Highly recommended for anyone looking to buy or rent property!”</p>
+									<h5>Sana Malik</h5>
+									<h6 class="col_2 mb-0">Islamabad</h6>
+								</div>
+							</div>
+
+						</div>
+					</div>
+					<div class="carousel-item">
+						<div class="testim_1i row">
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/hass-1.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1"> “I was able to sell my property easily using Realtor Portal. The process was transparent and quick.”</p>
+									<h5>Hassan Ali</h5>
+									<h6 class="col_2 mb-0">Rawalpindi</h6>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/ma-1.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1"> “Excellent service! The Realtor team guided <br>me through every step of buying my first home.”</p>
+									<h5>Maria Javed</h5>
+									<h6 class="col_2 mb-0">Faisalabad</h6>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="testim_1i1">
+									<span class="col_1">
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+										<i class="fa fa-star"></i>
+									</span>
+									<img style="border-radius:50%; margin-left:20px;" src="~/HomeAssets/img/bilal-14.jpg" alt="abc" height="50%" width="50">
+									<span style="font-size:60px;" class="d-block col_1 mt-2"><i class="fa fa-quote-left"></i></span>
+									<p class="mt-1">“I appreciate how easy it was to search and filter listings. Definitely the best real estate site I’ve used.”</p>
+									<h5>Bilal Khan</h5>
+									<h6 class="col_2 mb-0">Multan</h6>
+								</div>
+							</div>
+
+						</div>
+					</div>
+
+				</div>
+
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="connect">
+	<div class="container">
+		<div class="row locate_1 mb-4 text-center">
+			<div class="col-md-12">
+				<h2>We Are <span class="col_4">Here</span> For You</h2>
+				<p class="mb-0">
+					Our dedicated team is always ready to assist you in finding, buying, or selling your property with ease. <br>
+					Whether you're looking for a dream home or the perfect investment, Realtor Portal is here to guide you every step of the way.
+				</p>
+			</div>
+		</div>
+		<div class="row connect_1">
+			<div class="col-md-3">
+				<div class="connect_1i text-center">
+					<span style="font-size:40px;" class="col_1 d-inline-block"><i class="fa fa-map-marker"></i></span>
+					<h1>185+</h1>
+					<h5>Property Locations</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="connect_1i text-center">
+					<span style="font-size:40px;" class="col_1 d-inline-block"><i class="fa fa-users"></i></span>
+					<h1>135+</h1>
+					<h5>Professional Agents</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="connect_1i text-center">
+					<span style="font-size:40px;" class="col_1 d-inline-block"><i class="fa fa-building"></i></span>
+					<h1>235+</h1>
+					<h5>Property for Sell</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="connect_1i text-center">
+					<span style="font-size:40px;" class="col_1 d-inline-block"><i class="fa fa-home"></i></span>
+					<h1>2700+</h1>
+					<h5>Property for Rent</h5>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

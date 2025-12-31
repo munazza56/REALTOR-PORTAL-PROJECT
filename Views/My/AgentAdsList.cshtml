@@ -1,0 +1,51 @@
+﻿@model IEnumerable<REALTOR_E_PROJECT.Models.Agent>
+
+@{
+    ViewData["Title"] = "Agent Ads";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-success">Available <span class="text-danger">Agent Ads</span></h2>
+            <p class="text-muted">Find properties listed by trusted agents.</p>
+        </div>
+        <form method="get" asp-action="AgentAdsList" class="mb-4 d-flex" style="max-width: 400px;">
+            <input type="text" name="search" value="@ViewBag.Search" class="form-control me-2"
+                   placeholder="Search by title, location, or category..." />
+            <button type="submit" class="btn btn-success">Search</button>
+        </form>
+
+
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 col-sm-6">
+                    <div class="card border-0 shadow-lg h-100">
+                        <img src="~/AgentImage/@item.Image" alt="Property Image" class="card-img-top" style="height: 220px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-success fw-bold">@item.Title</h5>
+                            <p class="text-muted mb-2">@item.Description</p>
+                            <p><i class="fa fa-map-marker text-danger me-2"></i>@item.Location</p>
+                            <p><strong>Category:</strong> @item.CategoryListing?.CategoryName - @item.CategoryListing?.ListingName</p>
+                            <p class="fw-bold text-dark">Price: <span class="text-danger">$@item.Price</span></p>
+                            <a asp-action="AgentAdDetail" asp-route-id="@item.Id" class="btn btn-success btn-sm mt-2">View Details</a>
+
+                        </div>
+                        <div class="card-footer text-muted small text-center"> 
+                             Posted on @item.CreatedAt.ToString("dd MMM yyyy") 
+                         </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<style>
+    .card:hover {
+        transform: translateY(-5px);
+        transition: all 0.3s ease-in-out;
+    }
+</style>

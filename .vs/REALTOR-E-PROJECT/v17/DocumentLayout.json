@@ -1,0 +1,518 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\controllers\\mycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:controllers\\mycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\agent\\viewagentads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\agent\\viewagentads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\controllers\\agentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:controllers\\agentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\controllers\\privatesellercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:controllers\\privatesellercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\selleradslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\selleradslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\agentadslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\agentadslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\agentaddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\agentaddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\models\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:models\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\models\\sellerimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:models\\sellerimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\models\\privateseller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:models\\privateseller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\mortagecalculator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\mortagecalculator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\wwwroot\\homeassets\\css\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:wwwroot\\homeassets\\css\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\wwwroot\\homeassets\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:wwwroot\\homeassets\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\viewuserpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\viewuserpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\admin\\fetch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\admin\\fetch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\privateseller\\addads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\privateseller\\addads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\privateseller\\userads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\privateseller\\userads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\selleraddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\selleraddetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\my\\userdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\my\\userdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\migrations\\20251019061607_categorylistngs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:migrations\\20251019061607_categorylistngs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\migrations\\20251019061024_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:migrations\\20251019061024_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|d:\\xamp\\htdocs\\realtor-e-project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BC5327B-3FA7-43BD-9593-EDFA8F4714CB}|REALTOR-E-PROJECT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyController.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\MyController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MyController.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\MyController.cs",
+              "RelativeToolTip": "Controllers\\MyController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwKIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:23:12.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewAgentAds.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Agent\\ViewAgentAds.cshtml",
+              "RelativeDocumentMoniker": "Views\\Agent\\ViewAgentAds.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Agent\\ViewAgentAds.cshtml",
+              "RelativeToolTip": "Views\\Agent\\ViewAgentAds.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T10:44:16.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AgentAdDetail.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\AgentAdDetail.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\AgentAdDetail.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\AgentAdDetail.cshtml",
+              "RelativeToolTip": "Views\\My\\AgentAdDetail.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:53:19.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:18:34.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\AdminLayout.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T09:53:11.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrivateSellerController.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\PrivateSellerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PrivateSellerController.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\PrivateSellerController.cs",
+              "RelativeToolTip": "Controllers\\PrivateSellerController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwFwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:18:26.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Payment.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\Payment.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Payment.cshtml",
+              "RelativeToolTip": "Views\\My\\Payment.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T11:30:54.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AgentController.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\AgentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AgentController.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Controllers\\AgentController.cs",
+              "RelativeToolTip": "Controllers\\AgentController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA5wFoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:15:21.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SellerAdsList.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\SellerAdsList.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\SellerAdsList.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\SellerAdsList.cshtml",
+              "RelativeToolTip": "Views\\My\\SellerAdsList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T06:42:51.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AgentAdsList.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\AgentAdsList.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\AgentAdsList.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\AgentAdsList.cshtml",
+              "RelativeToolTip": "Views\\My\\AgentAdsList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T06:19:12.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PrivateSeller.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\PrivateSeller.cs",
+              "RelativeDocumentMoniker": "Models\\PrivateSeller.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\PrivateSeller.cs",
+              "RelativeToolTip": "Models\\PrivateSeller.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:34:58.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SignUp.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\SignUp.cs",
+              "RelativeDocumentMoniker": "Models\\SignUp.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\SignUp.cs",
+              "RelativeToolTip": "Models\\SignUp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:04:51.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SellerImage.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\SellerImage.cs",
+              "RelativeDocumentMoniker": "Models\\SellerImage.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Models\\SellerImage.cs",
+              "RelativeToolTip": "Models\\SellerImage.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:03:07.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserLayout.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\UserLayout.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\UserLayout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T09:57:18.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\wwwroot\\HomeAssets\\css\\index.css",
+              "RelativeDocumentMoniker": "wwwroot\\HomeAssets\\css\\index.css",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\wwwroot\\HomeAssets\\css\\index.css",
+              "RelativeToolTip": "wwwroot\\HomeAssets\\css\\index.css",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAowHMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-27T03:21:11.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MortageCalculator.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\MortageCalculator.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\MortageCalculator.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\MortageCalculator.cshtml",
+              "RelativeToolTip": "Views\\My\\MortageCalculator.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:09:36.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\Index.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Index.cshtml",
+              "RelativeToolTip": "Views\\My\\Index.cshtml",
+              "ViewState": "AgIAABQBAAAAAAAAAAAAABwBAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T00:22:45.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "global.css",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\wwwroot\\HomeAssets\\css\\global.css",
+              "RelativeDocumentMoniker": "wwwroot\\HomeAssets\\css\\global.css",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\wwwroot\\HomeAssets\\css\\global.css",
+              "RelativeToolTip": "wwwroot\\HomeAssets\\css\\global.css",
+              "ViewState": "AgIAAK0CAAAAAAAAAAAAAKwDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-27T04:34:38.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ViewUserPayment.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\ViewUserPayment.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\ViewUserPayment.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\ViewUserPayment.cshtml",
+              "RelativeToolTip": "Views\\My\\ViewUserPayment.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T11:24:08.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserAds.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\PrivateSeller\\UserAds.cshtml",
+              "RelativeDocumentMoniker": "Views\\PrivateSeller\\UserAds.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\PrivateSeller\\UserAds.cshtml",
+              "RelativeToolTip": "Views\\PrivateSeller\\UserAds.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T10:45:35.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:37:19.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Fetch.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Admin\\Fetch.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Fetch.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Admin\\Fetch.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Fetch.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T16:37:42.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddAds.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\PrivateSeller\\AddAds.cshtml",
+              "RelativeDocumentMoniker": "Views\\PrivateSeller\\AddAds.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\PrivateSeller\\AddAds.cshtml",
+              "RelativeToolTip": "Views\\PrivateSeller\\AddAds.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T22:04:42.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SellerAdDetail.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\SellerAdDetail.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\SellerAdDetail.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\SellerAdDetail.cshtml",
+              "RelativeToolTip": "Views\\My\\SellerAdDetail.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T07:54:36.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\Register.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\Register.cshtml",
+              "RelativeToolTip": "Views\\My\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:38:43.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserData.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\UserData.cshtml",
+              "RelativeDocumentMoniker": "Views\\My\\UserData.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\My\\UserData.cshtml",
+              "RelativeToolTip": "Views\\My\\UserData.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:50:04.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:06:00.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251019061607_categoryListngs.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Migrations\\20251019061607_categoryListngs.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251019061607_categoryListngs.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Migrations\\20251019061607_categoryListngs.cs",
+              "RelativeToolTip": "Migrations\\20251019061607_categoryListngs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:16:08.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251019061024_User.cs",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Migrations\\20251019061024_User.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251019061024_User.cs",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\Migrations\\20251019061024_User.cs",
+              "RelativeToolTip": "Migrations\\20251019061024_User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:10:26.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\XAMP\\htdocs\\REALTOR-E-PROJECT\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T05:52:25.689Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

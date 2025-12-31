@@ -1,0 +1,38 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model REALTOR_E_PROJECT.Models.PrivateSeller
+@{
+    ViewData["Title"] = "Seller Ad Detail";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="row g-0">
+                <!-- Image -->
+                <div class="col-md-6">
+                    <img src="~/SellerImages/@Model.Image" class="img-fluid rounded-start" alt="Seller Property Image">
+                </div>
+
+                <!-- Details -->
+                <div class="col-md-6">
+                    <div class="card-body p-4">
+                        <h3 class="fw-bold text-success">@Model.Title</h3>
+                        <p class="text-muted mb-2">@Model.Description</p>
+                        <p><strong>Category:</strong> @Model.CategoryListing?.CategoryName</p>
+                        <p><strong>Location:</strong> @Model.Location</p>
+                        <p><strong>Price:</strong> $@Model.Price</p>
+                        <p><strong>Listed On:</strong> @Model.CreatedAt.ToShortDateString()</p>
+
+                        <a href="javascript:history.back()" class="btn btn-outline-success rounded-pill mt-3">
+                            <i class="fa fa-arrow-left"></i> Back to Ads
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

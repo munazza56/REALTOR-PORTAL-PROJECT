@@ -1,0 +1,78 @@
+﻿@model REALTOR_E_PROJECT.Models.SellerImage
+
+@{
+    ViewData["Title"] = "Add Ads";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Add Selling Advertisement</h4>
+            <p class="card-description">Enter ad details below</p>
+
+            <form asp-action="AddAds" method="post" enctype="multipart/form-data" class="forms-sample">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <!-- Title -->
+                <div class="form-group">
+                    <label asp-for="Title" class="control-label"></label>
+                    <input asp-for="Title" class="form-control" placeholder="Enter ad title" />
+                    <span asp-validation-for="Title" class="text-danger"></span>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label asp-for="Description" class="control-label"></label>
+                    <textarea asp-for="Description" class="form-control" rows="3" placeholder="Enter ad description"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <!-- Location -->
+                <div class="form-group">
+                    <label asp-for="Location" class="control-label"></label>
+                    <input asp-for="Location" class="form-control" placeholder="Enter location" />
+                    <span asp-validation-for="Location" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="CategoryListingId" class="control-label"></label>
+                    <select asp-for="CategoryListingId"
+                            asp-items="ViewBag.CategoryListings"
+                            class="form-select"
+                            style="background-color:#fff; border:1px solid purple; color:#212529; box-shadow:none; outline:none;"
+                            onfocus="this.style.boxShadow='none'; this.style.border='1px solid purple';"
+                            onblur="this.style.border='1px solid purple';"
+                            onmouseover="this.style.backgroundColor='#fff';"
+                            onmouseout="this.style.backgroundColor='#fff';">
+                        <option value="">-- Select Category & Listing --</option>
+                    </select>
+                    <span asp-validation-for="CategoryListingId" class="text-danger"></span>
+                </div>
+
+                <!-- Price -->
+                <div class="form-group">
+                    <label asp-for="Price" class="control-label"></label>
+                    <input asp-for="Price" class="form-control" placeholder="Enter price" />
+                    <span asp-validation-for="Price" class="text-danger"></span>
+                </div>
+
+                <!-- Photo -->
+                <div class="form-group">
+                    <label asp-for="Photo" class="control-label"></label>
+                    <input asp-for="Photo" type="file" class="form-control" />
+                    <span asp-validation-for="Photo" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-gradient-primary me-2">Create</button>
+                <a asp-action="Index" class="btn btn-light">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\REALTOR-E-PROJECT.props" />
+</Project>
